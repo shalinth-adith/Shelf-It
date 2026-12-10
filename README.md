@@ -10,8 +10,10 @@ No account. No server. **No network requests of any kind.**
 
 ## Status
 
-v1.0.0 — feature complete and in use. Not yet in the Chrome Web Store, so installing means
-**Load unpacked** for now; see *Running it* below. 107 tests pass with `npm test`.
+v1.0.0 — feature complete and **live on the Chrome Web Store**:
+[install Shelf It](https://chromewebstore.google.com/detail/jcaohideamcbjblhfiobpflhegnjealk).
+To run it from source, use **Load unpacked**; see *Running it* below. 107 tests pass with
+`npm test`.
 
 ## Hard constraints
 
@@ -40,7 +42,9 @@ store/          privacy policy
 
 ## Running it
 
-Chrome: `chrome://extensions` → enable **Developer mode** → **Load unpacked** → select
+Chrome, from the store: [install Shelf It](https://chromewebstore.google.com/detail/jcaohideamcbjblhfiobpflhegnjealk).
+
+Chrome, from source: `chrome://extensions` → enable **Developer mode** → **Load unpacked** → select
 `shelf/`.
 
 Safari: `xcrun safari-web-extension-converter shelf/ --project-location ../shelf-safari
